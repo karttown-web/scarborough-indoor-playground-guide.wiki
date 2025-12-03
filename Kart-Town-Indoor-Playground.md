@@ -25,8 +25,7 @@ making it the perfect destination for family-friendly adventures that spark joy.
 > **Lisa Rajkumar-Maharaj**
 >
 > 12 months ago
->
-> ![Google](https://cdn.trustindex.io/assets/platform/Google/star/f.svg)![Google](https://cdn.trustindex.io/assets/platform/Google/star/f.svg)![Google](https://cdn.trustindex.io/assets/platform/Google/star/f.svg)![Google](https://cdn.trustindex.io/assets/platform/Google/star/f.svg)![Google](https://cdn.trustindex.io/assets/platform/Google/star/f.svg)
+
 
 My kids had an awesome time driving. The arcade was also great value in terms of coins to games. Everyone left happy, and our
 
